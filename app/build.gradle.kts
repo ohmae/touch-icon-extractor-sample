@@ -13,7 +13,7 @@ plugins {
 val applicationName = "WebClip"
 val versionMajor = 0
 val versionMinor = 5
-val versionPatch = 6
+val versionPatch = 7
 
 android {
     namespace = "net.mm2d.webclip"
